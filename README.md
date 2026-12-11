@@ -1,4 +1,4 @@
-# motogfast-android16
+# Motorola G Fast (2020), Android 16 DSU
 How to load android 16 thru dsu
 needs to have magisk on stock
 
