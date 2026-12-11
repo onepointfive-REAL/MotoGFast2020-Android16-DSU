@@ -1,21 +1,143 @@
-# Motorola G Fast (2020), Android 16 DSU
-How to load android 16 thru dsu
-needs to have magisk on stock
+# Motorola Moto G Fast (2020) — Android 16 DSU Installation Guide
 
-this is for motorola g fast 2020 (arm64, not a64)
-I dont have a Motorola g fast 2020 with a64 (see [a64 use](https://github.com/onepointfive-REAL/motogfast-android16/edit/main/README.md#a64-use), so if it wont boot, that is likely the problem)
+Run Android 16 on your **Motorola Moto G Fast (2020)** without replacing your stock ROM! This guide covers installing a LineageOS Generic System Image (GSI) through DSU (Dynamic System Updates), while retaining your existing stock installation and Magisk setup.
 
-Goto [releases for misterztr lineage os gsi](https://github.com/MisterZtr/LineageOS_gsi/releases)
+## Device compatibility
 
-download LineageOS-xx.x-xxxxxxxx-VANILLA-EXT4-GSI.7z to your computer, and extract the 7z with 7zip. then upload the img file to your phone.
+| Requirement | Details |
+|---|---|
+| Device | Motorola Moto G Fast (2020) |
+| Architecture | ARM64 (NOT A64) |
+| Base ROM | Stock Motorola firmware |
+| Root | Magisk required |
+| Installation method | DSU / Dynamic System Updates |
+| Android version | Android 16 |
 
-download [app-release.apk and module_DSU_Sideloader-gsid.zip](https://github.com/VegaBobo/DSU-Sideloader/releases)
+> **Important compatibility notice**
+>
+> This guide is written and tested for the ARM64 variant of the Moto G Fast (2020). I do not own the A64 variant, so I cannot confirm whether these instructions or the recommended GSI will work on it.
 
-install the magisk module, then the app and restart. you might have to clear up storage until you have 20% avaible (like 80% used and under), so just warning you. so make a folder, in the dsu app, then click the img file, and install it. (note may have to check unmount SD and keep screen on in settings cuz it does take awhile to install.)
+## 1. Download the required files
 
-planning to update for Android 17 too, most features work in 16, camera, bluetooth, wifi are all working.
+You'll need a compatible LineageOS GSI and DSU Sideloader.
 
-### a64 use
+**LineageOS GSI**
 
-if you have a64 use (its older but it should work)
-[Andy Yan's GSI's](https://sourceforge.net/projects/andyyan-gsi/files/) or [LineageOS-a64_gsi](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases)
+[Download from MisterZtr's LineageOS GSI releases](https://github.com/MisterZtr/LineageOS_gsi/releases)
+
+Download a release named similarly to:
+
+`LineageOS-xx.x-xxxxxxxx-VANILLA-EXT4-GSI.7z`
+
+Extract the archive on your computer using [7-Zip](https://www.7-zip.org/). Transfer the extracted `.img` file to your phone.
+
+**DSU Sideloader**
+
+[Download DSU Sideloader releases](https://github.com/VegaBobo/DSU-Sideloader/releases)
+
+Download these two files:
+
+- `app-release.apk` — DSU Sideloader application.
+- `module_DSU_Sideloader-gsid.zip` — Magisk module required for this setup.
+
+## 2. Prepare your phone
+
+Before installing the GSI, make sure your phone has sufficient free internal storage.
+
+**Storage requirements**
+
+DSU installation needs additional storage for the dynamic system image. If your storage is nearly full, installation may fail.
+
+I recommend having approximately 20% or more free storage before proceeding.
+
+**Install the required components**
+
+1. Open Magisk.
+2. Install `module_DSU_Sideloader-gsid.zip` through the Modules section.
+3. Install `app-release.apk`.
+4. Reboot your phone to activate the module.
+
+Your phone should now be ready for DSU installation.
+
+## 3. Install the Android 16 GSI
+
+1. Open DSU Sideloader.
+2. Create or select a folder for your GSI image.
+3. Browse to the extracted `.img` file.
+4. Select the image and begin installation.
+5. Wait for the installation process to complete.
+
+**Recommended application settings**
+
+- **Keep screen on:** Enable this to prevent interruptions while the image is being installed.
+- **Unmount SD:** Enable this if needed to avoid storage-related issues.
+
+Installation may take several minutes. Avoid interrupting the process.
+
+## 4. Boot into Android 16
+
+After the installation completes, follow the application's instructions to reboot into the newly installed dynamic system.
+
+Your original stock ROM is retained separately, so you can return to your regular Android installation using the DSU controls.
+
+**Enjoy Android 16 on your Moto G Fast!**
+
+## 5. Tested features
+
+The following features have been confirmed working on my ARM64 Motorola Moto G Fast (2020):
+
+| Feature | Status |
+|---|---|
+| Wi-Fi | Working |
+| Bluetooth | Working |
+| Camera | Working |
+| Fingerprint | Working |
+| PIN authentication | Working |
+
+Most functionality appears to work, but this is still an unofficial GSI installation. Expect possible bugs, unexpected behavior, or hardware compatibility issues.
+
+## 6. Android 17
+
+Android 17 is also on my radar!
+
+I plan to update this guide with Android 17 installation instructions once a compatible GSI is available and tested on the device.
+
+## A64 variant (untested)
+
+Have the older A64 variant? You may need a different GSI.
+
+Here are two alternative sources worth trying:
+
+- [Andy Yan's GSI Builds](https://sourceforge.net/projects/andyyan-gsi/files/)
+- [LineageOS A64 GSI Releases](https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases)
+
+**A64 compatibility has not been tested.** I do not own this variant, so I cannot guarantee that either GSI will boot or function correctly.
+
+## Disclaimer & Liability
+
+By following this guide, you acknowledge that modifying your device's software comes with risks. You are doing this entirely at your own risk.
+
+I am **NOT responsible** for:
+
+- Thermonuclear war.
+- Broken, corrupted, or otherwise unusable SD cards.
+- Bricked devices.
+- Bootloops or devices that refuse to boot.
+- Lost, corrupted, or damaged data.
+- Lost photos, files, apps, or personal information.
+- Failed installations or incompatible GSI images.
+- Broken hardware features or unexpected software bugs.
+- Magisk modules causing problems with your device.
+- Your alarm not going off because your phone decided it didn't want to boot.
+- Voided warranties or warranty-related issues.
+- Any other damage, inconvenience, or unexpected consequences resulting from following this guide.
+
+**YOU HAVE BEEN WARNED.**
+
+This guide is provided *AS IS*, without any guarantees that it will work on your particular device. Compatibility may vary depending on hardware revisions, firmware versions, and installed modifications.
+
+Always back up important data before experimenting. Make sure you understand what you're doing before proceeding.
+
+If your device explodes, gains sentience, starts mining Bitcoin, or declares independence, that's between you and your device.
+
+**Proceed at your own risk.**
