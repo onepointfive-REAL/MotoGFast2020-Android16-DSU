@@ -57,6 +57,8 @@ I recommend having approximately 20% or more free storage before proceeding.
 3. Install `app-release.apk`.
 4. Reboot your phone to activate the module.
 
+Do **NOT** skip the `module_DSU_Sideloader-gsid.zip` file. It doesn't work without it. I spent 30 minutes troubleshooting it, so spare yourself the time and install it.
+
 Your phone should now be ready for DSU installation.
 
 ## 3. Install the Android 16 GSI
