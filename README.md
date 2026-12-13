@@ -63,11 +63,50 @@ Your phone should now be ready for DSU installation.
 
 ## 3. Install the Android 16 GSI
 
+**Option 1: DSU Sideloader**
+
 1. Open DSU Sideloader.
 2. Create or select a folder for your GSI image.
 3. Browse to the extracted `.img` file.
-4. Select the image and begin installation.
-5. Wait for the installation process to complete.
+4. Select the image and configure your desired userdata size.
+5. Begin installation.
+6. Wait for the installation process to complete.
+
+**Option 2: Use the included Windows batch script**
+
+If DSU Sideloader imposes allocation limits or doesn't let you select your desired userdata size, you can use the included `dsutool.bat` script instead.
+
+1. Make sure ADB is installed and working on your computer.
+2. Extract the downloaded GSI archive (for example, `.7z`) to obtain the `.img` file.
+3. Compress the extracted `.img` into a `.img.gz` file:
+   - Open 7-Zip.
+   - Right-click the `.img` file.
+   - Select **7-Zip → Add to archive...**
+   - Set **Archive format** to `gzip`.
+   - Set **Compression level** to `1 - Fastest` (lowest compression level) to reduce compression time.
+   - Set the archive name to `system.img.gz`.
+   - Click **OK**.
+4. Transfer the compressed `system.img.gz` file to your phone, preferably into the `Download` folder.
+5. Enable USB debugging and connect your phone to your computer.
+6. Open Command Prompt in the folder containing `dsutool.bat`.
+7. Run the script with your image's Android-side path and desired userdata size in GB.
+8. The script calculates the uncompressed image size, checks available storage, and calculates the requested userdata allocation.
+9. Confirm the installation prompt on your phone and wait for DSU to finish installing.
+10. Reboot to the GSI using the notification
+    
+Example:
+
+```bat
+dsutool.bat /storage/emulated/0/Download/system.img.gz 4
+```
+
+**Important notes:**
+- The script uses Android's built-in `gzip` and `wc` utilities to calculate the image size.
+- The script's storage check is a conservative estimate, not a guarantee that DSU will install successfully.
+- Existing DSU images and userdata already consume `/data` storage. Account for them when checking available space.
+- Do not delete an existing DSU unless you're sure you no longer need it.
+- This method does not bypass Android's actual storage requirements or guarantee larger allocations.
+
 
 **Recommended application settings**
 
