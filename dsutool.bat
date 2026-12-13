@@ -43,7 +43,7 @@ if "%SPACE_STATUS%"=="LOW" (
 )
 
 echo Launching DSU VerificationActivity...
-rem adb shell am start-activity -n com.android.dynsystem/com.android.dynsystem.VerificationActivity -a android.os.image.action.START_INSTALL -d "file://%~1" --el KEY_SYSTEM_SIZE %SYSTEM_BYTES% --el KEY_USERDATA_SIZE %USERDATA_BYTES%
+adb shell am start-activity -n com.android.dynsystem/com.android.dynsystem.VerificationActivity -a android.os.image.action.START_INSTALL -d "file://%~1" --el KEY_SYSTEM_SIZE %SYSTEM_BYTES% --el KEY_USERDATA_SIZE %USERDATA_BYTES%
 
 echo.
 echo Confirm the prompt on your phone screen to start installing.
