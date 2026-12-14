@@ -1,3 +1,5 @@
+![Lineage OS 23 Banner](./assets/lineageos-23.avif)
+
 # Motorola Moto G Fast (2020) — Android 16 DSU Installation Guide
 
 Run Android 16 on your **Motorola Moto G Fast (2020)** without replacing your stock ROM! This guide covers installing a LineageOS Generic System Image (GSI) through DSU (Dynamic System Updates), while retaining your existing stock installation and Magisk / APatch setup.
