@@ -172,7 +172,7 @@ Android 17 is also on my radar!
 
 I plan to update this guide with Android 17 installation instructions once a compatible GSI is available and tested on the device.
 
-UPDATE: I tried [https://github.com/eyzner/LineageOS-GSI/releases](eyzner's) Android 17 GSI, No boot. It waits a little bit then goes to recovery. Not trying to troubleshoot. Likely compatibility problem.
+UPDATE: I tried [eyzner's](https://github.com/eyzner/LineageOS-GSI/releases) Android 17 GSI, No boot. It waits a little bit then goes to recovery. Not trying to troubleshoot. Likely compatibility problem.
 
 ## A64 variant (untested)
 
