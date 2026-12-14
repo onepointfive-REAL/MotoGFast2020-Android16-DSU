@@ -117,11 +117,12 @@ If DSU Sideloader imposes allocation limits or doesn't let you select your desir
    - Click **OK**.
 4. Transfer the compressed `system.img.gz` file to your phone, preferably into the `Download` folder.
 5. Enable USB debugging and connect your phone to your computer.
-6. Open Command Prompt in the folder containing `dsutool.bat`.
-7. Run the script with your image's Android-side path and desired userdata size in GB.
-8. The script calculates the uncompressed image size, checks available storage, and calculates the requested userdata allocation.
-9. Confirm the installation prompt on your phone and wait for DSU to finish installing.
-10. Reboot to the GSI using the notification
+6. Start ADB and allow the prompt on your phone.
+7. Open Command Prompt in the folder containing `dsutool.bat`.
+8. Run the script with your image's Android-side path and desired userdata size in GB.
+9. The script calculates the uncompressed image size, checks available storage, and calculates the requested userdata allocation.
+10. Confirm the installation prompt on your phone and wait for DSU to finish installing.
+11. Reboot to the GSI using the notification
     
 Example:
 
