@@ -1,6 +1,6 @@
 # Motorola Moto G Fast (2020) — Android 16 DSU Installation Guide
 
-Run Android 16 on your **Motorola Moto G Fast (2020)** without replacing your stock ROM! This guide covers installing a LineageOS Generic System Image (GSI) through DSU (Dynamic System Updates), while retaining your existing stock installation and Magisk setup.
+Run Android 16 on your **Motorola Moto G Fast (2020)** without replacing your stock ROM! This guide covers installing a LineageOS Generic System Image (GSI) through DSU (Dynamic System Updates), while retaining your existing stock installation and Magisk / APatch setup.
 
 ## Device compatibility
 
@@ -9,7 +9,7 @@ Run Android 16 on your **Motorola Moto G Fast (2020)** without replacing your st
 | Device | Motorola Moto G Fast (2020) |
 | Architecture | ARM64 (NOT A64) |
 | Base ROM | Stock Motorola firmware |
-| Root | Magisk required |
+| Root | Magisk / APatch required |
 | Installation method | DSU / Dynamic System Updates |
 | Android version | Android 16 |
 
@@ -50,12 +50,39 @@ DSU installation needs additional storage for the dynamic system image. If your 
 
 I recommend having approximately 20% or more free storage before proceeding.
 
+---
+
+**Option 1: Magisk (Doesn't run right in GSI)**
+
 **Install the required components**
 
 1. Open Magisk.
 2. Install `module_DSU_Sideloader-gsid.zip` through the Modules section.
 3. Install `app-release.apk`.
 4. Reboot your phone to activate the module.
+
+---
+
+**Option 2: APatch (Runs in the GSI)**
+
+**1. Install and set up APatch.**
+
+**2. Install Hybrid Mount.**
+
+- Download and install the Hybrid Mount ZIP through APatch's Modules section.
+- Select **Magic Mount** during installation. (Volume down)
+- Reboot your phone.
+
+**3. Install DSU Sideloader.**
+
+- Install `module_DSU_Sideloader-gsid.zip` through APatch.
+- Reboot your phone.
+
+**4. Install&#x20;**`app-release.apk`**.**
+
+**5. Open DSU Sideloader and grant root access through APatch.**
+
+---
 
 Do **NOT** skip the `module_DSU_Sideloader-gsid.zip` file. It doesn't work without it. I spent 30 minutes troubleshooting it, so spare yourself the time and install it.
 
