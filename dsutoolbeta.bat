@@ -38,6 +38,7 @@ for /f "delims=" %%G in ('powershell -NoProfile -Command "[Math]::Round([double]
 for /f "delims=" %%G in ('powershell -NoProfile -Command "[Math]::Round([double]%FREE_BYTES% / 1073741824, 2)"') do set "FREE_GB=%%G"
 
 :: Needed storage calculations
+for /f "delims=" %%N in ('powershell -NoProfile -Command "[Math]::Max(0, [int64]%TOTAL_REQ% - [int64]%FREE_BYTES%)"') do set "NEEDED_BYTES=%%N"
 for /f "delims=" %%G in ('powershell -NoProfile -Command "[Math]::Round([double]%NEEDED_BYTES% / 1073741824, 2)"') do set "NEEDED_GB=%%G"
 
 echo ----------------------------------------
