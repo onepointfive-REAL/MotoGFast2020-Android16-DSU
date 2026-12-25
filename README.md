@@ -202,7 +202,31 @@ This was a standby-focused test with both Wi-Fi and Bluetooth turned off. Result
 - These results represent one device and one test, not a guaranteed battery-life estimate. 
 - The recorded test was using `23.2-20260524-VANILLA-EXT4-GSI`.
 
-## 7. Android 17
+## 7. Automate "Dual-Boot" flows
+
+Two Automate flows are included to make switching between the host OS and DSU container easier.
+
+**Root access is required for both flows. (if you used this guide you probably already have root)**
+
+### Included Flows
+
+| Flow | Compatibility | Description |
+|---|---|---|
+| `Dualbootrebootv3.flo` | DSU container only | To reboot while staying in DSU. Designed for the DSU container only. Asks for confirmation before rebooting, without returning to the host OS or using Sticky Mode. |
+| `Dualbootv5.flo` | Host OS and DSU container | Detects the current environment, asks for confirmation, and safely shuts down and switches accordingly. |
+
+### Home Screen Shortcuts
+
+For easier access, you can add either flow directly to your Android home screen.
+
+1. Open the desired flow in Automate.
+2. Open its **Flow beginning** block.
+3. Select **Install home screen shortcut**.
+4. Confirm the shortcut if Android asks.
+
+You can then launch the flow directly from your home screen without manually opening Automate and finding it.
+
+## 8. Android 17
 
 Android 17 is also on my radar!
 
