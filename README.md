@@ -122,7 +122,7 @@ If DSU Sideloader imposes allocation limits or doesn't let you select your desir
 8. Run the script with your image's Android-side path and desired userdata size in GB.
 9. The script calculates the uncompressed image size, checks available storage, and calculates the requested userdata allocation.
 10. Confirm the installation prompt on your phone and wait for DSU to finish installing.
-11. Reboot to the GSI using the notification
+11. Reboot to the GSI using the notification.
     
 Example:
 
@@ -153,6 +153,9 @@ Your original stock ROM is retained separately, so you can return to your regula
 
 **Enjoy Android 16 on your Moto G Fast!**
 
+I would recommend **DISABLING** vibration because some UI elements, like the brightness slider, set the vibration motor off like crazy. My suspicion is Android 16 was made for devices with a much better vibration motor, so the "fine haptics" kind of make it vibrate too much.
+
+
 ## 5. Tested features
 
 The following features have been confirmed working on my ARM64 Motorola Moto G Fast (2020):
@@ -164,6 +167,7 @@ The following features have been confirmed working on my ARM64 Motorola Moto G F
 | Camera | Working |
 | Fingerprint | Working |
 | PIN authentication | Working |
+| Vibration | Working |
 
 Most functionality appears to work, but this is still an unofficial GSI installation. Expect possible bugs, unexpected behavior, or hardware compatibility issues.
 
