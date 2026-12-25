@@ -194,7 +194,9 @@ BatteryStats showed very little background activity during the recorded period:
 
 This was a standby-focused test with both Wi-Fi and Bluetooth turned off. Results will vary with connectivity, screen usage, applications, signal strength, and device condition.
 
-**Note:** These results represent one device and one test, not a guaranteed battery-life estimate.
+**Notes:** 
+- These results represent one device and one test, not a guaranteed battery-life estimate. 
+- The recorded test was using `23.2-20260524-VANILLA-EXT4-GSI`.
 
 ## 7. Android 17
 
