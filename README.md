@@ -167,7 +167,36 @@ The following features have been confirmed working on my ARM64 Motorola Moto G F
 
 Most functionality appears to work, but this is still an unofficial GSI installation. Expect possible bugs, unexpected behavior, or hardware compatibility issues.
 
-## 6. Android 17
+## 6. Battery Life
+
+The Android 16 GSI demonstrated excellent standby battery life on the Moto G Fast (2020).
+
+### Recorded Results
+
+- **Time on battery:** Approximately 11 days and 3 hours.
+- **Battery remaining:** 58%.
+- **Battery consumed:** Approximately 42%.
+- **Average battery consumption:** Approximately 3.8% per day.
+- **Battery health:** 93% of original design capacity.
+- **Reported maximum capacity:** 3,829 mAh.
+- **Wi-Fi:** Disabled.
+- **Bluetooth:** Disabled.
+
+### Background Activity
+
+BatteryStats showed very little background activity during the recorded period:
+
+- Approximately 1 minute and 8 seconds of partial wakelocks.
+- Approximately 12 seconds of full wakelocks.
+- Approximately 3 minutes of SystemUI CPU activity.
+
+### Test Conditions
+
+This was a standby-focused test with both Wi-Fi and Bluetooth turned off. Results will vary with connectivity, screen usage, applications, signal strength, and device condition.
+
+**Note:** These results represent one device and one test, not a guaranteed battery-life estimate.
+
+## 7. Android 17
 
 Android 17 is also on my radar!
 
