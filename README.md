@@ -101,6 +101,11 @@ Your phone should now be ready for DSU installation.
 5. Begin installation.
 6. Wait for the installation process to complete.
 
+**Recommended application settings**
+
+- **Keep screen on:** Enable this to prevent interruptions while the image is being installed.
+- **Unmount SD:** Enable this if needed to avoid storage-related issues.
+
 **Option 2: Use the included Windows batch script**
 
 If DSU Sideloader imposes allocation limits or doesn't let you select your desired userdata size, you can use the included `dsutool.bat` script instead.
@@ -136,12 +141,6 @@ dsutool.bat /storage/emulated/0/Download/system.img.gz 4
 - Existing DSU images and userdata already consume `/data` storage. Account for them when checking available space.
 - Do not delete an existing DSU unless you're sure you no longer need it.
 - This method does not bypass Android's actual storage requirements or guarantee larger allocations.
-
-
-**Recommended application settings**
-
-- **Keep screen on:** Enable this to prevent interruptions while the image is being installed.
-- **Unmount SD:** Enable this if needed to avoid storage-related issues.
 
 Installation may take several minutes. Avoid interrupting the process.
 
